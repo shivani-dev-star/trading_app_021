@@ -180,3 +180,9 @@ This project was developed for educational and assignment purposes.
 
 ### Order Confirmation
 ![Order Confirmation](screenshots/order_confirmation.jpeg)
+
+## 🎥 App Walkthrough
+
+Watch the complete application walkthrough:
+
+[021 Trading App - Demo Video](https://youtu.be/PNgKt5TtoNs)
