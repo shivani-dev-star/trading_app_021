@@ -161,3 +161,22 @@ Flutter Developer
 ## License
 
 This project was developed for educational and assignment purposes.
+## 📱 App Screenshots
+
+### Market Screen
+![Market Screen](screenshots/market_screen_ss.jpeg)
+
+### Watchlist
+![Watchlist](screenshots/watchlist.jpeg)
+
+### Buy / Sell
+![Buy Sell](screenshots/buy_sell.jpeg)
+
+### Holdings
+![Holdings](screenshots/holding.jpeg)
+
+### Order History
+![Order History](screenshots/order_history_ss.jpeg)
+
+### Order Confirmation
+![Order Confirmation](screenshots/order_confirmation.jpeg)
